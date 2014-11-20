@@ -1,6 +1,6 @@
 Welcome to the masav-plataforma-ISI wiki!
 
-Trabajamos en el diseño e implementación de una plataforma para juegos en el que, de partida, vamos a tener alojado el popular juego de "carcassonne" (se podría meter más juegos en el futuro). Estamos en la primera fase, es decir, transformando la idea sobre papel al código.
+Trabajamos en el diseño e implementación de una plataforma para juegos. En el que, de partida, vamos a tener alojado el popular juego de "carcassonne" (se podría meter más juegos en el futuro). Estamos en la primera fase, es decir, transformando la idea sobre papel al código.
 
 Como primer objetivo inmediato, dentro de una semana, hemos de tener listo las base de datos(dos colecciones de usuarios, lista de mensajes, de puntuaciones, etc) y definir los diferentes elementos canvas. Ese avance nos permitirá facilitarles el trabajo a uno de los grupos con el que interopermos. 
 
