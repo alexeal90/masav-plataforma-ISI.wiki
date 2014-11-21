@@ -5,3 +5,12 @@ Trabajamos en el diseño e implementación de una plataforma para juegos. En el 
 Como primer objetivo inmediato, dentro de una semana, hemos de tener listo las base de datos(dos colecciones de usuarios, lista de mensajes, de puntuaciones, etc) y definir los diferentes elementos canvas. Ese avance nos permitirá facilitarles el trabajo a uno de los grupos con el que interopermos. 
 
 En la primera reunión decidimos definir el esquema de proyecto y diseñar las diferentes páginas de navegación sobre papel. Tras unos días centrados en la apariencia del sitio, actualmente, nos centramos más en la parte que nos relaciona con nuestros compañeros de la UI(User Interface) y como no, al grupo de la AI(Artificial Intelligence)
+
+Miercoles 19 Noviembre
+Hemos realizado una segunda reunión con los demás miembros de nuestro equipo (IA e IU) y hemos quedado con ellos en que tenemos que pasarles de nuestra base de datos el id de los usuarios que vayan a jugar en la partida, ellos se encargarían de la implementación del resto de la partida. Lo que si nos deberían de dar al finalizar la partida es la id del usuario ganador junto con los puntos que ha acumulado en la partida, estamos pensando si necesitamos solo esa información del primero o del resto de personas también.
+
+Jueves 20 Noviembre
+Después de realizar la parte gráfica de nuestra plataforma sobre papel, nos hemos dispuesto a realizarla a partir del tutorial de canvas que se nos proporcionó en nuestra primera práctica. El resultado ha sido que hemos entendido como funcionan los canvas y la inclusión de tres de ellos como si fueran los tres menus que queriamos implementar desde nuestros bocetos(los cuales subiremos en breves). El menu de juego en general (Botones de juego y de partidas), un chat entre usuarios y la pantalla del juego en general.
+
+Viernes 21 Noviembre
+Hemos realizado la creación de nuestros tipos de botones en el menu normal, los cuales hemos creado a partir de una herramienta que hemos encontrado por internet ya que los botones predefinidos no nos acabaron de convencer. Una vez generado el botón lo hemos introducido en nuestra página.
