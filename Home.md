@@ -14,3 +14,7 @@ Después de realizar la parte gráfica de nuestra plataforma sobre papel, nos he
 
 Viernes 21 Noviembre
 Hemos realizado la creación de nuestros tipos de botones en el menu normal, los cuales hemos creado a partir de una herramienta que hemos encontrado por internet ya que los botones predefinidos no nos acabaron de convencer. Una vez generado el botón lo hemos introducido en nuestra página.
+
+Martes 25 Noviembre
+Después de hablar con Pedro nos damos cuenta que lo estamos enfocando mal, nos proponemos hacer ya mismo el envío de mensajes por chat y realizar un diagrama del funcionamiento general de nuestra plataforma, para verlo todo más claro.
+
