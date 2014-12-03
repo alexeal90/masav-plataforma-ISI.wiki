@@ -1,3 +1,0 @@
-Otros días. Agregado al código para crear las partidas y poder utilizar el chat, aún no logramos que se impriman los mensajes en pantalla. Realizado los prototipos de diagramas ER y de tabla de datos. Hablado con los demás grupos lo que necesitan para funcionar, con que les pasemos las Id de usuarios que juegan una partida y el numero de jugadores que vamos a meter en ella. Ellos deben de devolvernos la puntuación para actualizarla en la base de datos.
-
-3 Diciembre. Corregidos diagramas ER y las tablas de datos. Hechos los subscribe y los publish.
