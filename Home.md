@@ -21,3 +21,5 @@ Después de hablar con Pedro nos damos cuenta que lo estamos enfocando mal, nos 
 Otros días. Agregado al código para crear las partidas y poder utilizar el chat, aún no logramos que se impriman los mensajes en pantalla. Realizado los prototipos de diagramas ER y de tabla de datos. Hablado con los demás grupos lo que necesitan para funcionar, con que les pasemos las Id de usuarios que juegan una partida y el numero de jugadores que vamos a meter en ella. Ellos deben de devolvernos la puntuación para actualizarla en la base de datos.
 
 3 Diciembre. Corregidos diagramas ER y las tablas de datos. Hechos los subscribe y los publish.
+
+10 Diciembre. Durante esta semana hemos sido capaces de completar el proceso de crear una partida, y crear la botonera para poder acceder a crear partida, además de introducir el login y una tabla que nos indiquen nuestras partidas creadas, tenemos de prueba definidas un par de partidas a modo  de items en nuestra colección para que aparezcan en nuestra tabla. También hemos hecho un formulario para crear una partida nueva y queremosque se muestre al pulsar el boton New Game.
