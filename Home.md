@@ -25,3 +25,12 @@ Otros días. Agregado al código para crear las partidas y poder utilizar el cha
 10 Diciembre. Durante esta semana hemos sido capaces de completar el proceso de crear una partida, y crear la botonera para poder acceder a crear partida, además de introducir el login y una tabla que nos indiquen nuestras partidas creadas, tenemos de prueba definidas un par de partidas a modo  de items en nuestra colección para que aparezcan en nuestra tabla. También hemos hecho un formulario para crear una partida nueva y queremos que se muestre al pulsar el boton New Game.
 
 Después de hablar con el grupo de IA llegamos al acuerdo de pasarles los parámetros que necesitan para comenzar la partida por una de las funciones que nos proporcionan (generar_partida), con los campos id_partida, nºjugadores, array de jugadores que juegan en la partida. Nos comentan que si necesitamos ver su código nos metamos en el repositorio de albertoflorez. Aún tenemos que discutir cómo nos pasaran ellos a nosotros el que la partida ha terminado, pero de momento parece que utilizando una función de la misma forma que para pasarles los parámetros de una partida nueva.
+
+15 Diciembre. Estos días hemos conseguido unir los dos archivos de cliente y servidor, estando por separado, hasta ahora lo teníamos todo guardado en un solo archivo y por eso las colecciones de lib no funcionaban, ahora esas bases de datos, tras el cambio, están operativas.
+
+También hemos conseguido que al pulsar el botón new Game se nos habra una pestaña con un formulario en el que podremos elegir las características de la partida que queremos añadir a nuestra base de datos, ahora falta que al pinchar en el botón de crear, añadido también a dicha pestaña, nos lo guarde en la base de datos.
+
+Implementados los botones de los juegos alien invasion y frootwars además del carcassone. De esta manera podemos elegir el juego al que queremos acceder. Lo que se ve de momento es el canvas de dichos juegos, no los juegos en si.
+
+Para hoy tenemos que terminar la funcionabilidad del chat para que escriba sólo la persona que esté logueada pueda hablar por él. 
+
