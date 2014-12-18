@@ -34,3 +34,6 @@ Implementados los botones de los juegos alien invasion y frootwars además del c
 
 Para hoy tenemos que terminar la funcionabilidad del chat para que escriba sólo la persona que esté logueada pueda hablar por él. 
 
+18 Diciembre. Hemos terminado el chat, ya nos pinta, guarda y nos enseña los mensajes de solamente el chat en el que nos encontramos.Además hemos añadido funcionalidades a nuestras bases de datos, agregando partidas, borrándolas, añadiendo un estado para impedir al jugador tocar botones mientras espera compañeros de partida, y asegurándonos de que no se pueden crear dos partidas con el mismo nombre, además de añadir la opción de poder cancelar la partida y dejar de esperar la cola.
+
+
