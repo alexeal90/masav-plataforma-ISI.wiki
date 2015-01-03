@@ -1,0 +1,2 @@
+2 de enero:
+Hemos conseguido pintar el canvas del "carcassone" y del "newGame" sin que se solapen con la columna del  chat y del menu. Seguimos trabajando en pintar y centrar los demás(el de allienInvasion y el del Frootwars)
