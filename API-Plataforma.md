@@ -18,5 +18,6 @@
 });
 
 # Cancelar una partida
+
 # Visualizar partidas
 # 
