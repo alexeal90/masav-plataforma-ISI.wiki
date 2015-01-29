@@ -24,8 +24,9 @@
 
 
 # Empezar una partida
-Aquí empieza a ejecutarse el código de la I.A 
-   reactiva = Turno.find();
+Aquí empieza a ejecutarse el código de la I.A <br>
+   
+  reactiva = Turno.find();
    reactiva.forEach(function(m){
    if(m.Comando === "EmpezarPartida" && m.ladoscroll == ""){
      console.log("1111");
