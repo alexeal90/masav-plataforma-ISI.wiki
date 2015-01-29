@@ -18,6 +18,19 @@
 });
 
 # Cancelar una partida
+   Para ello buscamos el identificador de la partida en la base de datos y llamar a remove pasándole dicha id
+   match_id = Matches_games.findOne({match_name:match_name});
+   Matches_games.remove(match_id._id)
 
-# Visualizar partidas
+
+# Empezar una partida
+Aquí empieza a ejecutarse el código de la I.A 
+   reactiva = Turno.find();
+   reactiva.forEach(function(m){
+   if(m.Comando === "EmpezarPartida" && m.ladoscroll == ""){
+     console.log("1111");
+     $('#tablero').show(); ....
+    EmpezarTodo(m.ID_Partida, m.Jugadores, m.User_id);
+    .....
+
 # 
